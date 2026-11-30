@@ -153,6 +153,8 @@ INDEX = """<!doctype html>
 <title>NHN Cloud 아이콘 라이브러리</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<link rel="icon" href="images/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="images/favicon-180.png">
 <style>
   body{font:15px/1.7 -apple-system,"Segoe UI",system-ui,sans-serif;color:#222;
        max-width:36rem;margin:18vh auto;padding:0 1.5rem}

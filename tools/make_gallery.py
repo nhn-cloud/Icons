@@ -36,6 +36,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+# 카탈로그에 팔레트를 걸어 놓는 차례.
+ORDER = ['General', 'Business', 'Services', 'Resources', 'Arrows', 'Annotations', 'Groups']
 DIST = ROOT / 'dist'
 EDITOR = 'https://app.diagrams.net/'
 BANNER = 'images/nhn-cloud-header.png'   # 머리 배너. 없으면 그냥 빠진다
@@ -221,6 +223,12 @@ def build():
             total += 1
         palettes.append({'no': p.stem, 'title': short, 'tiles': tiles})
 
+    # 화면 차례는 파일 번호가 아니라 ORDER 가 정한다. dist/ 의 번호는 draw.io
+    # 패널 차례이고, 카탈로그는 장표를 만드는 사람이 먼저 찾는 순서로 놓는다.
+    # ORDER 에 없는 팔레트는 뒤에 이름순으로 붙여 새 팔레트가 조용히 사라지지 않게 한다.
+    palettes.sort(key=lambda q: (ORDER.index(q['title']) if q['title'] in ORDER
+                                 else len(ORDER), q['title']))
+
     def figure(t, pal):
         svg_link = ('<a href="%s" download title="원본 SVG 파일을 내려받습니다">SVG</a>'
                     % html.escape(t['svg'])) if t['svg'] else ''
@@ -279,10 +287,8 @@ def build():
 
     # 그림은 파일이 있을 때만 건다. 없으면 깨진 이미지 대신 파란 바탕에 제목만 남는다.
     img = '<img src="%s" alt="">' % BANNER if (ROOT / BANNER).exists() else ''
-    banner = '<div class="banner">%s<b>NHN Cloud Icons Catalog</b></div>' % img
-    page = (PAGE.replace('__TOTAL__', str(total))
-                .replace('__PALETTES__', str(len(palettes)))
-                .replace('__CHIPS__', chips)
+    banner = '<div class="banner">%s<b>NHN Cloud 아이콘 라이브러리</b></div>' % img
+    page = (PAGE.replace('__CHIPS__', chips)
                 .replace('__BANNER__', banner)
                 .replace('__BODY__', '\n'.join(body)))
     OUT.write_text(page, encoding='utf-8', newline='\n')
@@ -293,9 +299,11 @@ def build():
 PAGE = """<!doctype html>
 <html lang="ko">
 <meta charset="utf-8">
-<title>NHN Cloud 아이콘 카탈로그</title>
+<title>NHN Cloud 아이콘 라이브러리</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<link rel="icon" href="images/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="images/favicon-180.png">
 <style>
  :root{--line:#e5e5e5;--muted:#666;--accent:#125DE6}
  *{box-sizing:border-box}
@@ -312,10 +320,16 @@ PAGE = """<!doctype html>
  header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);
         padding:14px 20px 10px;z-index:5}
  /* 제목은 배너가 이미 달고 있어 머리에서는 뺐다. 남은 줄은 쓰는 법 안내다. */
- p.sub{margin:0 0 10px;color:var(--muted);font-size:12px}
- p.sub a{color:var(--accent)}
+ p.sub{margin:0 0 4px;color:#333;font-size:12px}
+ /* 쓰는 경우는 둘뿐이다. 어느 줄을 보면 되는지가 먼저 눈에 들어와야 해서
+    조건을 굵게 앞세우고 할 일을 뒤에 둔다. */
+ ul.how{margin:0 0 10px;padding:0;list-style:none;color:var(--muted);font-size:12px}
+ ul.how li{margin-top:2px}
+ ul.how b{color:#333;font-weight:600}
+ ul.how kbd{font:inherit;color:#333;background:#f4f6fa;border:1px solid var(--line);
+            border-radius:4px;padding:1px 5px;white-space:nowrap}
  /* 한글은 글자 아무 데서나 끊긴다. 숫자·링크는 통째로 넘기게 묶는다. */
- p.sub .nw{white-space:nowrap}
+ p.sub .nw,ul.how .nw{white-space:nowrap}
  .tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
  input[type=search]{flex:0 0 260px;padding:7px 10px;border:1px solid var(--line);
                     border-radius:6px;font:inherit}
@@ -387,11 +401,11 @@ PAGE = """<!doctype html>
 </style>
 __BANNER__
 <header>
- <p class="sub">원하는 아이콘을 바로 사용할 수 있습니다.
-   여러 개의 아이콘을 클릭 후 <b>draw.io 에서 열기</b>로 구성도를 그릴 수 있습니다.
-   아이콘 하나만 사용하려면 원하는 파일 형식의 버튼을 클릭 해 PPT에 붙여넣기 할 수 있습니다.
-   &nbsp;|&nbsp; <span class="nw">팔레트 __PALETTES__개 · 도형 __TOTAL__개</span>
-   &nbsp;·&nbsp; <span class="nw"><a href="./?setup">팔레트를 draw.io 에 설치</a></span></p>
+ <p class="sub">원하는 아이콘을 선택해 PPT에 바로 붙여 넣거나, 여러 개를 선택해 draw.io에서 구성도를 그릴 수 있습니다.</p>
+ <ul class="how">
+  <li><b>아이콘 하나만 쓸 때</b> &mdash; 아이콘 타일 하단의 <span class="nw">PNG</span> 또는 <span class="nw">SVG</span> 버튼을 눌러 복사한 뒤 PPT나 문서에 붙여 넣으세요.</li>
+  <li><b>구성도를 그릴 때</b> &mdash; 필요한 아이콘을 여러 개 클릭한 후 <kbd>draw.io에서 열기</kbd>를 누르세요.</li>
+ </ul>
  <div class="tools">
   <input type="search" id="q" placeholder="이름·한글로 찾기 (예: load, shield, 매출, 계약)" autocomplete="off">
   <div class="chips" id="chips"><button type="button" data-filter="" aria-pressed="true">전체</button>__CHIPS__</div>
@@ -409,8 +423,7 @@ __BODY__
     <button type="button" id="copyAll">모두 복사</button>
     <button type="button" id="clear">비우기</button>
     <span class="grow"></span>
-    <small id="hint">담은 것을 누르면 빠집니다. 라이브러리는 draw.io 의
-      <b>파일 &gt; 라이브러리 열기 &gt; 디바이스</b> 로 엽니다.</small>
+    <small id="hint">담은 것을 누르면 빠집니다.</small>
   </div>
   <div id="tray"></div>
 </div>

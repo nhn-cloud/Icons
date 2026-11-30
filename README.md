@@ -26,7 +26,7 @@ NHN Cloud 아키텍처 다이어그램을 그리는 데 필요한 서비스 아�
 
 | # | 팔레트 | 담긴 것 | 개수 | 배포본 |
 | --- | --- | --- | --- | --- |
-| 01 | Box Type | 그룹 컨테이너 + 서비스마다의 박스 | 134 | 154 |
+| 01 | Groups | 그룹 컨테이너 + 서비스마다의 박스 | 134 | 154 |
 | 02 | Services | 서비스 아이콘 | 119 | 136 |
 | 03 | Resources | 서비스에 딸린 리소스 아이콘 | 35 | 34 |
 | 04 | General | 일반 아이콘 (`main` 의 general_icons 30종) | 30 | 30 ✓ |
@@ -35,7 +35,6 @@ NHN Cloud 아키텍처 다이어그램을 그리는 데 필요한 서비스 아�
 | 07 | Extra | 계정·장비·문서 등 + 카테고리 아이콘 | 68 | 71 |
 | 08 | Templates | 예시 구성도 (끌어다 놓으면 통째로 들어감) | 10 | 10 ✓ |
 | 09 | Presentation | 제안서 보조용 flat 아이콘 | 12 | — |
-| 10 | Retired | 홈페이지에서 빠지거나 개명된 아이콘 | 15 | — |
 
 `Arrows` · `Annotations` · `Templates` 는 배포 라이브러리와 **내용이 한 글자까지 같습니다**
 (엔트리의 이름·크기·태그·도형 XML 전부 대조 확인). 아이콘이 아니라 draw.io 도형이라
@@ -55,12 +54,12 @@ annotations      주석 도형 22종 (SVG 없음, mxGraphModel XML)  -> Annotati
 templates        예시 구성도 10종 (SVG 없음, mxGraphModel XML) -> Templates
 02-general       일반 리소스          03-industry   산업·개념   -> General · Extra
 04-identity      계정·역할                                      -> Extra
-05-groups        그룹 컨테이너                                  -> Box Type
+05-groups        그룹 컨테이너                                  -> Groups
 06-architecture  구성도 명세 4건 (생성기용 YAML. 팔레트에는 안 들어감)
 07-compute … 28-governance-audit      서비스 카테고리 22개       -> Services · Resources
                  (각 디렉터리의 category/ 는 Extra 와 General 양쪽으로)
 29-presentation  제안서·구성도 보조용 flat 아이콘 (Figma 출처)   -> Presentation
-30-retired       홈페이지에서 빠지거나 개명된 아이콘             -> Retired
+30-retired       홈페이지에서 빠지거나 개명된 아이콘 (팔레트에는 안 들어감)
 ```
 
 각 카테고리 디렉터리는 `category/`, `services/`, `resources/`로 나뉩니다. 리소스는 해당되는 8개 카테고리에만 있습니다.

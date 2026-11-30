@@ -89,9 +89,9 @@ python tools/nhn_diagram.py --list templates       # PPT 예시 구성도 4종
   사용자에게 "라이브러리에 없다. 무엇으로 대체할까" 하고 묻는다.
 - 같은 이름이 여러 팔레트에 있으면 `"General/Notification"` 처럼 `팔레트/이름` 으로 적는다.
   실제 충돌은 `Notification`(General·Resources) 한 건뿐이다.
-- 서비스는 아이콘(`Services`)과 박스(`Box Type`)로 둘 다 있고 이름이 같다. `icon:` 은
+- 서비스는 아이콘(`Services`)과 박스(`Groups`)로 둘 다 있고 이름이 같다. `icon:` 은
   아이콘을, `group:` 은 그룹 컨테이너를 집으므로 이름만 써도 된다. 박스 형태로 쓰고
-  싶으면 `"Box Type/Load Balancer"` 처럼 적는다.
+  싶으면 `"Groups/Load Balancer"` 처럼 적는다.
 
 ### 3. 명세 작성 → 사용자 확인
 
@@ -155,7 +155,7 @@ title: 3-Tier Web Service on NHN Cloud   # 선택. 왼쪽 위 제목
 dir: row                                  # 최상위 배치 방향 row | col (기본·권장 row — 가로형)
 items:
   - {id: users, icon: Users, label: 사용자}
-  - group: Region                         # Box Type 팔레트 이름
+  - group: Region                         # Groups 팔레트 이름
     label: KR1 (판교)                      # 생략 시 그룹 이름이 레이블
     dir: row
     items:

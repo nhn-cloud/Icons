@@ -1,9 +1,9 @@
 # NHN Cloud 아이콘 분류 단일 원천
 #
 # 팔레트는 사내 배포 라이브러리(NHNCloud-*.xml)와 같은 구성·같은 순서다.
-#   Box Type · Services · Resources · General · Arrows · Annotations · Extra
+#   Groups · Services · Resources · General · Arrows · Annotations · Extra
 # 앞의 넷은 main 브랜치(github.com/nhn-cloud/Icons)의 아이콘 유형 체계다.
-# Business 와 Retired 는 이 저장소에만 있는 팔레트라 뒤에 둔다.
+# Business 는 이 저장소에만 있는 팔레트라 뒤에 둔다.
 # Business 는 영업·사업부서 장표용이라 구성도용 팔레트와 쓰는 사람이 다르다.
 # 항목마다 group 을 달아 갤러리에서 쓰임새별 소제목으로 묶는다.
 #
@@ -14,10 +14,11 @@
 # Annotations 는 아이콘이 아니라 draw.io 도형이라 SVG 에서 만들 수 없다. 배포
 # 라이브러리에서 풀어 icons/annotations 에 XML 로 두고 kind: raw 로 다시 압축한다.
 # Templates 팔레트(빈 틀·예시 구성도 10종)는 쓰이지 않아 걷어냈다.
+# Retired 팔레트(단종·개명 아이콘)도 걷어냈다. 원본 SVG 는 icons/30-retired/ 에 남아 있다.
 version: 3
 palettes:
   - id: "01-box-type"
-    title: "NHN Cloud / Box Type"
+    title: "NHN Cloud / Groups"
     kind: groups
     containers:
       - slug: grp-auto-scaling-group
@@ -1657,52 +1658,3 @@ palettes:
         group: "클라우드·인프라"
         tags: "확장 확장성 증설 스케일"
         src: 29-business/ic-business-scalability.svg
-  - id: "10-retired"
-    title: "NHN Cloud / Retired"
-    kind: flat
-    icons:
-      - slug: ic-ai-service-fashion
-        name: "AI Service Fashion"
-        src: 30-retired/ic-ai-service-fashion.svg
-      - slug: ic-application-service-jeus-instance
-        name: "Application Service JEUS Instance"
-        src: 30-retired/ic-application-service-jeus-instance.svg
-      - slug: ic-application-service-maps
-        name: "Application Service Maps"
-        src: 30-retired/ic-application-service-maps.svg
-      - slug: ic-application-service-rtcs
-        name: "Application Service RTCS"
-        src: 30-retired/ic-application-service-rtcs.svg
-      - slug: ic-application-service-webtob-instance
-        name: "Application Service WebtoB Instance"
-        src: 30-retired/ic-application-service-webtob-instance.svg
-      - slug: ic-collaboration-dooray-erp-finance
-        name: "Collaboration Dooray ERP Finance"
-        src: 30-retired/ic-collaboration-dooray-erp-finance.svg
-      - slug: ic-compute-bare-metal-instance
-        name: "Compute Bare Metal Instance"
-        src: 30-retired/ic-compute-bare-metal-instance.svg
-      - slug: ic-compute-ephemeral-storage-instance
-        name: "Compute Ephemeral Storage Instance"
-        src: 30-retired/ic-compute-ephemeral-storage-instance.svg
-      - slug: ic-contact-center-mobile-contact
-        name: "Contact Center Mobile Contact"
-        src: 30-retired/ic-contact-center-mobile-contact.svg
-      - slug: ic-database-redis-instance
-        name: "Database Redis Instance"
-        src: 30-retired/ic-database-redis-instance.svg
-      - slug: ic-game-smart-downloader
-        name: "Game Smart Downloader"
-        src: 30-retired/ic-game-smart-downloader.svg
-      - slug: ic-mobile-service-iap
-        name: "Mobile Service IAP"
-        src: 30-retired/ic-mobile-service-iap.svg
-      - slug: ic-monitoring-compute-monitoring
-        name: "Monitoring Compute Monitoring"
-        src: 30-retired/ic-monitoring-compute-monitoring.svg
-      - slug: ic-security-captcha
-        name: "Security Captcha"
-        src: 30-retired/ic-security-captcha.svg
-      - slug: ic-security-csap-saas-guide
-        name: "Security Csap Saas Guide"
-        src: 30-retired/ic-security-csap-saas-guide.svg
