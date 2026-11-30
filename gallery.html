@@ -697,8 +697,6 @@
   <div class="row">
     <b>담은 아이콘 <span id="count">0</span>개</b>
     <button type="button" id="open" class="primary">draw.io 에서 열기</button>
-    <button type="button" id="lib">라이브러리(.xml) 받기</button>
-    <button type="button" id="copyAll">모두 복사</button>
     <button type="button" id="clear">비우기</button>
     <span class="grow"></span>
     <small id="hint">담은 것을 누르면 빠집니다.</small>
@@ -751,19 +749,6 @@
     btn.classList.add('done');
     btn.textContent = label;
     setTimeout(function () { btn.classList.remove('done'); btn.textContent = old; }, 1200);
-  }
-
-  function copy(text, btn, label) {
-    function done() { flash(btn, label || '복사됨'); }
-    function fallback() {
-      var ta = document.createElement('textarea');
-      ta.value = text; document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); done(); } catch (err) {}
-      document.body.removeChild(ta);
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, fallback);
-    } else { fallback(); }
   }
 
   // ---- PNG 복사 -------------------------------------------------------
@@ -939,39 +924,6 @@
     deflate(xml).then(function (b64) {
       var frag = b64 ? encodeURIComponent(b64) : encodeURIComponent(xml);
       window.open('https://app.diagrams.net/?title=' + title + '#R' + frag, '_blank', 'noopener');
-    });
-  });
-
-  document.getElementById('copyAll').addEventListener('click', function () {
-    if (!sel.length) return;
-    copy(merge(sel), this, '복사됨');
-  });
-
-  document.getElementById('lib').addEventListener('click', function () {
-    if (!sel.length) return;
-    var btn = this;
-    if (typeof CompressionStream === 'undefined') {
-      document.getElementById('hint').textContent =
-        '이 브라우저는 라이브러리 생성을 지원하지 않습니다. 최신 Edge·Chrome 에서 열어 주세요.';
-      return;
-    }
-    Promise.all(sel.map(function (fig) {
-      return deflate(fig.dataset.xml).then(function (b64) {
-        var e = { xml: b64, w: +fig.dataset.w || 64, h: +fig.dataset.h || 64 };
-        if (fig.dataset.aspect) { e.aspect = fig.dataset.aspect; }
-        e.title = fig.dataset.title;
-        return e;
-      });
-    })).then(function (entries) {
-      var xml = '<mxlibrary title="NHN Cloud 선택">' + JSON.stringify(entries) + '</mxlibrary>';
-      var a = document.createElement('a');
-      a.href = URL.createObjectURL(new Blob([xml], { type: 'application/xml' }));
-      a.download = 'nhn-cloud-선택-' + entries.length + '개.xml';
-      document.body.appendChild(a); a.click(); document.body.removeChild(a);
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
-      var old = btn.textContent;
-      btn.textContent = '내려받음';
-      setTimeout(function () { btn.textContent = old; }, 1500);
     });
   });
 })();
