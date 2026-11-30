@@ -404,7 +404,7 @@ __BANNER__
 <header>
  <p class="sub">원하는 아이콘을 선택해 PPT에 바로 붙여 넣거나, 여러 개를 선택해 draw.io에서 구성도를 그릴 수 있습니다.</p>
  <ul class="how">
-  <li><b>아이콘 하나만 쓸 때</b> &mdash; 아이콘 타일 하단의 <span class="nw">PNG</span> 또는 <span class="nw">SVG</span> 버튼을 눌러 복사한 뒤 PPT나 문서에 붙여 넣으세요.</li>
+  <li><b>아이콘 하나만 쓸 때</b> &mdash; 아이콘 아래 <span class="nw">PNG</span> 버튼을 눌러 복사한 뒤 PPT에 붙여 넣으세요. 원본 파일이 필요하면 <span class="nw">SVG</span> 버튼으로 내려받을 수 있습니다.</li>
   <li><b>구성도를 그릴 때</b> &mdash; 필요한 아이콘을 여러 개 클릭한 후 <kbd>draw.io에서 열기</kbd>를 누르세요.</li>
  </ul>
  <div class="tools">
