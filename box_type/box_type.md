@@ -56,10 +56,10 @@
     </tr>
     <tr>
         <th>Subnet</th>
-        <td><img src="/files/box_type/color/General_Resources_Groups_Private subnet.png"></td>
-        <td><img src="/files/box_type/black/General_Resources_Groups_Private subnet.png"></td>
-        <td><img src="/files/box_type/color/General_Resources_Groups_Private subnet.svg"></td>
-         <td><img src="/files/box_type/black/General_Resources_Groups_Private subnet.svg"></td>
+        <td><img src="/files/box_type/color/General_Resources_Groups_Private_subnet.png"></td>
+        <td><img src="/files/box_type/black/General_Resources_Groups_Private_subnet.png"></td>
+        <td><img src="/files/box_type/color/General_Resources_Groups_Private_subnet.svg"></td>
+         <td><img src="/files/box_type/black/General_Resources_Groups_Private_subnet.svg"></td>
     </tr>
     <tr>
         <th>NHN Cloud Member</th>
@@ -374,8 +374,8 @@
     </tr>
     <tr>
         <th>Launching</th>
-        <td><img src="/files/box_type/color/ic-game-lauching-box.png"></td>
-        <td><img src="/files/box_type/color/ic-game-lauching-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-game-launching-box.png"></td>
+        <td><img src="/files/box_type/color/ic-game-launching-box.svg"></td>
     </tr>
     <tr>
         <th>Smart Downloader</th>
@@ -384,83 +384,83 @@
     </tr>
     <tr>
         <th>NHN AppGuard</th>
-        <td><img src="/files/box_type/color/ic-secutiry-nhn_appguard-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-nhn_appguard-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-nhn_appguard-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-nhn_appguard-box.svg"></td>
     </tr>
     <tr>
         <th>App Security Check</th>
-        <td><img src="/files/box_type/color/ic-secutiry-app_security_check-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-app_security_check-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-app_security_check-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-app_security_check-box.svg"></td>
     </tr>
     <tr>
         <th>Server Security Check</th>
-        <td><img src="/files/box_type/color/ic-secutiry-server_security_check-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-server_security_check-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-server_security_check-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-server_security_check-box.svg"></td>
     </tr>
         <tr>
         <th>Webshell Threat Detector</th>
-        <td><img src="/files/box_type/color/ic-secutiry-webshell_threat_detector-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-webshell_threat_detector-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-webshell_threat_detector-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-webshell_threat_detector-box.svg"></td>
     </tr>
         <tr>
         <th>Security Monitoring</th>
-        <td><img src="/files/box_type/color/ic-secutiry-security_monitoring-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-security_monitoring-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-security_monitoring-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-security_monitoring-box.svg"></td>
     </tr>
         <tr>
         <th>Basic Security</th>
-        <td><img src="/files/box_type/color/ic-secutiry-basic_security-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-basic_security-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-basic_security-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-basic_security-box.svg"></td>
     </tr>
         <tr>
         <th>CAPTCHA</th>
-        <td><img src="/files/box_type/color/ic-secutiry-captcha-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-captcha-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-captcha-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-captcha-box.svg"></td>
     </tr>
         <tr>
         <th>WEB Firewall</th>
-        <td><img src="/files/box_type/color/ic-secutiry-web_firewall-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-web_firewall-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-web_firewall-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-web_firewall-box.svg"></td>
     </tr>
         <tr>
         <th>Vaccine</th>
-        <td><img src="/files/box_type/color/ic-secutiry-vaccine-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-vaccine-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-vaccine-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-vaccine-box.svg"></td>
     </tr>
         <tr>
         <th>Secure Key Manager</th>
-        <td><img src="/files/box_type/color/ic-secutiry-secure_key_manager-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-secure_key_manager-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-secure_key_manager-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-secure_key_manager-box.svg"></td>
     </tr>
         <tr>
         <th>Security Compliance</th>
-        <td><img src="/files/box_type/color/ic-secutiry-compliance-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-compliance-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-compliance-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-compliance-box.svg"></td>
     </tr>
         <tr>
         <th>DDos Guard</th>
-        <td><img src="/files/box_type/color/ic-secutiry-ddos_guard-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-ddos_guard-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-ddos_guard-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-ddos_guard-box.svg"></td>
     </tr>
         <tr>
         <th>SIEM</th>
-        <td><img src="/files/box_type/color/ic-secutiry-siem-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-siem-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-siem-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-siem-box.svg"></td>
     </tr>
         <tr>
         <th>Security Advisor</th>
-        <td><img src="/files/box_type/color/ic-secutiry-security_advisor-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-security_advisor-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-security_advisor-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-security_advisor-box.svg"></td>
     </tr>
         <tr>
         <th>Network Firewall</th>
-        <td><img src="/files/box_type/color/ic-secutiry-network_firewall-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-network_firewall-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-network_firewall-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-network_firewall-box.svg"></td>
     </tr>
     <tr>
         <th>NHN Bastion</th>
-        <td><img src="/files/box_type/color/ic-secutiry-nhn_bastion-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-nhn_bastion-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-nhn_bastion-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-nhn_bastion-box.svg"></td>
     </tr>
     <tr>
         <th>CDN</th>
@@ -584,8 +584,8 @@
     </tr>
     <tr>
         <th>NHN Bastion</th>
-        <td><img src="/files/box_type/color/ic-secutiry-nhn_bastion-box.png"></td>
-        <td><img src="/files/box_type/color/ic-secutiry-nhn_bastion-box.svg"></td>
+        <td><img src="/files/box_type/color/ic-security-nhn_bastion-box.png"></td>
+        <td><img src="/files/box_type/color/ic-security-nhn_bastion-box.svg"></td>
     </tr>
     
 </table>

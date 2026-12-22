@@ -279,10 +279,10 @@
   </tr>
   <tr>
       <td>Notification</td>
-    <td><img src="/files/resources/monitoring/color/IaaS-Monitoring-Cloud_Monitoring-알림.png"></td>
-    <td><img src="/files/resources/monitoring/black/IaaS-Monitoring-Cloud_Monitoring-알림.png"></td>
-    <td><img src="/files/resources/monitoring/color/IaaS-Monitoring-Cloud_Monitoring-알림.svg"></td>
-    <td><img src="/files/resources/monitoring/black/IaaS-Monitoring-Cloud_Monitoring-알림.svg"></td>    
+    <td><img src="/files/resources/monitoring/color/IaaS-Monitoring-Cloud_Monitoring-Notification.png"></td>
+    <td><img src="/files/resources/monitoring/black/IaaS-Monitoring-Cloud_Monitoring-Notification.png"></td>
+    <td><img src="/files/resources/monitoring/color/IaaS-Monitoring-Cloud_Monitoring-Notification.svg"></td>
+    <td><img src="/files/resources/monitoring/black/IaaS-Monitoring-Cloud_Monitoring-Notification.svg"></td>    
     </tr>
 </table>
 

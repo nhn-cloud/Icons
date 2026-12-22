@@ -46,10 +46,10 @@
     </tr>
     <tr>
         <th>Mobile Devices</th>
-        <td><img src="/files/general_icons/color/General_Resources_Icon_Mobile Devices_dk.png"></td>
-        <td><img src="/files/general_icons/black/General_Resources_Icon_Mobile Devices_dk.png"></td>
-        <td><img src="/files/general_icons/color/General_Resources_Icon_Mobile Devices_dk.svg"></td>
-         <td><img src="/files/general_icons/black/General_Resources_Icon_Mobile Devices_dk.svg"></td>
+        <td><img src="/files/general_icons/color/General_Resources_Icon_Mobile_Devices_dk.png"></td>
+        <td><img src="/files/general_icons/black/General_Resources_Icon_Mobile_Devices_dk.png"></td>
+        <td><img src="/files/general_icons/color/General_Resources_Icon_Mobile_Devices_dk.svg"></td>
+         <td><img src="/files/general_icons/black/General_Resources_Icon_Mobile_Devices_dk.svg"></td>
     </tr>
     <tr>
         <th>Gateway</th>
@@ -102,10 +102,10 @@
     </tr>
     <tr>
         <th>Security</th>
-        <td><img src="/files/general_icons/color/ic-secutiry.png"></td>
-        <td><img src="/files/general_icons/black/ic-secutiry.png"></td>
-        <td><img src="/files/general_icons/color/ic-secutiry.svg"></td>
-         <td><img src="/files/general_icons/black/ic-secutiry.svg"></td>
+        <td><img src="/files/general_icons/color/ic-security.png"></td>
+        <td><img src="/files/general_icons/black/ic-security.png"></td>
+        <td><img src="/files/general_icons/color/ic-security.svg"></td>
+         <td><img src="/files/general_icons/black/ic-security.svg"></td>
     </tr>
     <tr>
         <th>Content Delivery</th>
