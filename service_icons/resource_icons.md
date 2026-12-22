@@ -327,7 +327,7 @@
         <th>black</th>
     </tr>
   <tr>
-    <td>NHN AppGuard</td>
+    <td>Network Firewall</td>
     <td>Firewall</td>
     <td><img src="/files/resources/security/color/Security_Sub_Firewall.png"></td>
     <td><img src="/files/resources/security/black/Security_Sub_Firewall.png"></td>

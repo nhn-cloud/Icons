@@ -32,10 +32,10 @@
     </tr>
     <tr>
         <th>Laptop</th>
-        <td><img src="/files/general_icons/color/General_Resources_Icon_Desktop_dk.png"></td>
-        <td><img src="/files/general_icons/black/General_Resources_Icon_Desktop_dk.png"></td>
-        <td><img src="/files/general_icons/color/General_Resources_Icon_Desktop_dk.svg"></td>
-         <td><img src="/files/general_icons/black/General_Resources_Icon_Desktop_dk.svg"></td>
+        <td><img src="/files/general_icons/color/General_Resources_Icon_Laptop_dk.png"></td>
+        <td><img src="/files/general_icons/black/General_Resources_Icon_Laptop_dk.png"></td>
+        <td><img src="/files/general_icons/color/General_Resources_Icon_Laptop_dk.svg"></td>
+         <td><img src="/files/general_icons/black/General_Resources_Icon_Laptop_dk.svg"></td>
     </tr>
     <tr>
         <th>Phone</th>
