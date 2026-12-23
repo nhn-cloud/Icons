@@ -329,9 +329,9 @@
   <tr>
     <td>Network Firewall</td>
     <td>Firewall</td>
-    <td><img src="/files/resources/security/color/Security_Sub_Firewall.png"></td>
-    <td><img src="/files/resources/security/black/Security_Sub_Firewall.png"></td>
-    <td><img src="/files/resources/security/color/Security_Sub_Firewall.svg"></td>
-    <td><img src="/files/resources/security/black/Security_Sub_Firewall.svg"></td>    
+    <td><img src="/files/resources/security/color/Security-Network_Firewall-Firewall.png"></td>
+    <td><img src="/files/resources/security/black/Security-Network_Firewall-Firewall.png"></td>
+    <td><img src="/files/resources/security/color/Security-Network_Firewall-Firewall.svg"></td>
+    <td><img src="/files/resources/security/black/Security-Network_Firewall-Firewall.svg"></td>    
   </tr>
   </table>
