@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+<g id="[NHNCloud]_architecture_icon_Black">
+<g id="Service Icons_2">
+<g id="Machine Learning">
+<g id="Contents">
+<g id="Service">
+<g id="Resource">
+<g id="Resource icon">
+<g id="icon">
+<g id="ic-Machine_Learning-AI_Easymaker-Inference-black">
+<path id="Union" d="M41.5904 12.5249C37.8414 6.78964 31.3633 3 24 3C12.402 3 3 12.402 3 24C3 25.4546 3.1479 26.8747 3.42948 28.2461L6.26231 27.079C6.08986 26.0785 6 25.0498 6 24C6 14.0589 14.0589 6 24 6C30.1069 6 35.5036 9.04124 38.7579 13.6918L41.5904 12.5249ZM8.87286 33.7595C12.0786 38.7181 17.656 42 24 42C33.9411 42 42 33.9411 42 24C42 22.7216 41.8667 21.4744 41.6133 20.2714L44.4281 19.1118C44.802 20.6803 45 22.317 45 24C45 35.598 35.598 45 24 45C16.4013 45 9.74516 40.9641 6.05832 34.919L8.87286 33.7595Z" fill-rule="evenodd" clip-rule="evenodd" fill="#222222" />
+<path id="Polygon 1" d="M43.5 18L39 24H48L43.5 18Z" fill="#222222" />
+<path id="Polygon 2" d="M4.5 30L0 24H9L4.5 30Z" fill="#222222" />
+<path id="Subtract" d="M19.5 12L24 14.625L28.5 12L33 14.625V19.625L36 21.375V26.625L33 28.375V33.375L28.5 36L24 33.375L19.5 36L15 33.375V28.375L12 26.625V21.375L15 19.625V14.625L19.5 12Z" fill-rule="evenodd" clip-rule="evenodd" fill="#222222" />
+<circle id="Ellipse 120" cx="12" cy="9" r="3.5" fill="white" stroke-width="3" stroke="#222222" />
+<circle id="Ellipse 121" cx="36" cy="39" r="3.5" fill="white" stroke-width="3" stroke="#222222" />
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>
